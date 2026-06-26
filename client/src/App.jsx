@@ -22,7 +22,7 @@ function App() {
 
         {/* Navigation Bar */}
         <nav className="navbar">
-          <div className="logo">sri.dev</div>
+          <div className="logo">s.dev</div>
           <div className="nav-links">
             <a href="#about">About</a>
             <a href="#resume">Resume</a>

@@ -3,7 +3,7 @@ import React from 'react';
 export default function Hero() {
   return (
     <div className="hero-section">
-      <h1>Hi, I'm <span className="highlight">srihitha kanumuri</span></h1>
+      <h1>Hi, I'm <span className="highlight">sampath yerukola</span></h1>
       <h2>Full Stack Software Engineer</h2>
       <p>I build scalable web applications with smooth user experiences, powered by modern tech stacks.</p>
       <div className="hero-cta">
